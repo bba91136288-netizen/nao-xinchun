@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>闹新春</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="demo-desktop" hidden></div>
+    <canvas id="stage"></canvas>
+    <div id="bubbles"></div>
+    <div id="rest-modal" hidden>
+      <div class="rest-card">
+        <div class="rest-badge">🏮 闹新春 · 护眼小提醒</div>
+        <h2>已经连坐 1 小时啦！</h2>
+        <p>起来伸个懒腰、喝口温水、眺望一下窗外吧～</p>
+        <div class="rest-actions">
+          <button id="rest-ok" class="btn-primary">活动好啦（关闭）</button>
+          <button id="rest-snooze" class="btn-sub">10 分钟后再提醒</button>
+          <button id="rest-disable" class="btn-link">不再提醒</button>
+        </div>
+      </div>
+    </div>
+    <div id="about-modal" hidden>
+      <div class="rest-card">
+        <div class="rest-badge">🏮 闹新春 v0.1.0</div>
+        <h2>作者：福禄观澜</h2>
+        <p>中国风节日桌面伴侣（Windows / macOS / Web）。<br />欢迎提建议、交流玩法，或定制专属桌面主题与小工具～</p>
+        <img class="about-qr" src="/wechat-qr.jpg" alt="微信扫码联系福禄观澜" onerror="this.hidden=true" />
+        <div class="about-info">微信扫码添加 · 账号：<strong>福禄观澜</strong></div>
+        <div class="rest-actions">
+          <button id="about-copy" class="btn-primary">复制账号名「福禄观澜」</button>
+          <button id="about-close" class="btn-sub">关闭</button>
+        </div>
+      </div>
+    </div>
+    <div id="demo-help" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

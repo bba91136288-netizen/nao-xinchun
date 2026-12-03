@@ -1,0 +1,22 @@
+{
+  "name": "nao-xinchun",
+  "private": true,
+  "version": "0.1.0",
+  "description": "闹新春 - 让电脑桌面过大年的像素风节日叠加层",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "tauri": "tauri",
+    "icon": "node scripts/make-icon.mjs && tauri icon app-icon.png"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "typescript": "^5",
+    "vite": "^6"
+  }
+}
